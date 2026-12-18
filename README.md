@@ -142,3 +142,20 @@ This project provides a practical introduction to quantum computing and its pote
 
 **Developed using:** Python, Qiskit, NumPy and Matplotlib.# BB84-Quantum-Key-Distribution
 An educational BB84 Quantum Key Distribution simulator using Python and Qiskit, demonstrating quantum encryption, key generation, eavesdropper detection, QBER analysis, channel noise, and One-Time Pad encryption.
+
+## Project Screenshots
+
+### 1. Alice's Quantum Circuit
+![Alice Quantum Circuit](results/alice_quantum_circuit.png)
+
+### 2. Ideal BB84 Results
+![Ideal BB84 Results](results/ideal_bb84_results.png)
+
+### 3. Eve Detection – QBER Analysis
+![Eve Detection Graph](results/eve_detection_graph.png)
+
+### 4. Channel Noise Simulation
+![Channel Noise Results](results/channel_noise_results.png)
+
+### 5. One-Time Pad Encryption
+![OTP Encryption](results/otp_encryption.png)
